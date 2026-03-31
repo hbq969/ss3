@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="560px" height="59px" viewBox="0 0 560 59" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>标题bg</title>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#02BCFF" stop-opacity="0.3" offset="0%"></stop>
+            <stop stop-color="#02BCFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#02BCFF" offset="0%"></stop>
+            <stop stop-color="#02BCFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="21.3853645%" x2="50%" y2="81.4415171%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#B3EBFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-中国地图" transform="translate(-1800, -1081)">
+            <g id="编组-9" transform="translate(1800, 531)">
+                <g id="标题bg" transform="translate(0, 550)">
+                    <polygon id="矩形" fill="url(#linearGradient-1)" points="4.86956522 27 560 27 555.130435 57 0 57"></polygon>
+                    <rect id="矩形" fill="url(#linearGradient-2)" x="0" y="57" width="555.130435" height="1.5"></rect>
+                    <g id="编组" transform="translate(21, 0)" fill-rule="nonzero">
+                        <polygon id="路径" fill="#16F1FF" points="27 27.6969231 7.23404987 48 0.561822865 41.58 14.2173689 27.5538462 0 12.2676923 6.82080826 6"></polygon>
+                        <text id="DDoS攻击告警趋势" fill="url(#linearGradient-3)" font-family="SourceHanSansSC-Bold, Source Han Sans SC" font-size="32" font-weight="bold">
+                            <tspan x="42" y="37">DDoS攻击告警趋势</tspan>
+                        </text>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

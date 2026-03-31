@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="41px" viewBox="0 0 48 41" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-定位</title>
+    <defs>
+        <linearGradient x1="50%" y1="8.28932779e-14%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#1BC4FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" stop-opacity="0.49923514" offset="99.9098558%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="50%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#D9F5FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#D9F5FF" stop-opacity="0.796875" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="50%" cy="50%" fx="50%" fy="50%" r="50%" gradientTransform="translate(0.5, 0.5), scale(0.3103, 1), rotate(90), scale(1, 3.154), translate(-0.5, -0.5)" id="radialGradient-3">
+            <stop stop-color="#1BC4FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" stop-opacity="0.692963287" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="50%" y1="50%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#D9F5FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#D9F5FF" stop-opacity="0.796875" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#16DFFF" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#D9F5FF" stop-opacity="0.4980059" offset="0%"></stop>
+            <stop stop-color="#D9F5FF" stop-opacity="0.796875" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-世界地图悬停" transform="translate(-40, -45)">
+            <g id="icon-定位" transform="translate(40, 45)">
+                <g id="编组-13" transform="translate(0, 22.8)">
+                    <path d="M6.7336504,8.34951009 C9.41126314,10.7325691 16.6446984,12.5 25.2,12.5 C33.1398788,12.5 39.9550038,10.9872961 43.0119978,8.86411975 C44.456343,9.34214653 45.6119514,9.8741319 46.4076904,10.4527238 C47.0747605,10.937759 47.5,11.442451 47.5,12 C47.5,12.6858106 46.8768197,13.2914655 45.9241631,13.8664446 C44.7399985,14.5811512 43.0026773,15.2192238 40.8492949,15.7575694 C36.5371843,16.8355971 30.5798333,17.5 24,17.5 C17.4201667,17.5 11.4628157,16.8355971 7.15070506,15.7575694 C4.99732265,15.2192238 3.26000148,14.5811512 2.07583688,13.8664446 C1.12318035,13.2914655 0.5,12.6858106 0.5,12 C0.5,11.3238652 1.1071176,10.7257169 2.03682542,10.1572539 C3.14466552,9.47987326 4.74891207,8.8708742 6.7336504,8.34951009 Z" id="形状结合" stroke="url(#linearGradient-2)" fill="url(#linearGradient-1)"></path>
+                    <ellipse id="椭圆形" stroke="url(#linearGradient-4)" stroke-width="0.5" fill="url(#radialGradient-3)" cx="24.6666667" cy="6" rx="19.0833333" ry="5.75"></ellipse>
+                </g>
+                <path d="M23.9991591,0.25 C27.0063947,0.25 30.0136934,1.39056388 32.308233,3.67217623 C34.5102776,5.85592424 35.7489232,8.82872502 35.7489232,11.9299757 C35.7489232,15.0312264 34.5102776,18.0040272 32.3080214,20.1879854 L23.9991716,28.4474826 L15.6900979,20.1865879 C13.4884152,18.0028856 12.25,15.0303373 12.25,11.9293757 C12.25,8.82841419 13.4884152,5.85586592 15.6903241,3.67193896 C17.9846248,1.39056388 20.9919235,0.25 23.9991591,0.25 Z M23.9991591,8.15021249 C22.9360213,8.15021249 21.9735307,8.58113422 21.2768245,9.2778404 C20.5801183,9.97454658 20.1491966,10.9370372 20.1491966,12.000175 C20.1491966,13.0633128 20.5801183,14.0258034 21.2768245,14.7225096 C21.9735307,15.4192158 22.9360213,15.8501375 23.9991591,15.8501375 C25.0622969,15.8501375 26.0247875,15.4192158 26.7214937,14.7225096 C27.4181999,14.0258034 27.8491216,13.0633128 27.8491216,12.000175 C27.8491216,10.9370372 27.4181999,9.97454658 26.7214937,9.2778404 C26.0247875,8.58113422 25.0622969,8.15021249 23.9991591,8.15021249 Z" id="形状" stroke="url(#linearGradient-6)" stroke-width="0.5" fill="url(#linearGradient-5)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

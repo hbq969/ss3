@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44px" height="44px" viewBox="0 0 44 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-地图告警图标</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#16F1FF" stop-opacity="0.349786932" offset="0%"></stop>
+            <stop stop-color="#16F1FF" stop-opacity="0.149776005" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#16F1FF" offset="0%"></stop>
+            <stop stop-color="#31F9FF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#D2FCFF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M22,40 C31.9411255,40 40,31.9411255 40,22 C40,12.0588745 31.9411255,4 22,4 C12.0588745,4 4,12.0588745 4,22 C4,31.9411255 12.0588745,40 22,40 Z" id="path-4"></path>
+        <mask id="mask-5" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="36" height="36" fill="white">
+            <use xlink:href="#path-4"></use>
+        </mask>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-中国地图" transform="translate(-864, -583)">
+            <g id="编组-10" transform="translate(700, 340)">
+                <g id="icon-地图告警图标" transform="translate(164, 243)">
+                    <circle id="椭圆形" stroke="url(#linearGradient-2)" stroke-width="1.5" fill="url(#linearGradient-1)" cx="22" cy="22" r="21.25"></circle>
+                    <g id="编组" transform="translate(12, 13)" fill="url(#linearGradient-3)" fill-rule="nonzero">
+                        <path d="M10.5,0 C14.6421596,0 18,3.3298584 18,7.4375 L18,16 L18.75,16 C19.5277778,16 19.9425926,16.2903704 19.9944444,16.8711111 L20,17 C20,17.6666667 19.5833333,18 18.75,18 L1.25,18 C0.472222222,18 0.0574074074,17.7096296 0.00555555556,17.1288889 L0,17 C0,16.3333333 0.416666667,16 1.25,16 L3,16 L3,7.4375 C3,3.3298584 6.3578404,0 10.5,0 Z M11.4793527,7.3142334 L11.835519,3.51953125 L6.47419085,9.6857666 L9.52106585,9.6857666 L9.16448103,13.4804688 L14.5258092,7.3142334 L11.4793527,7.3142334 L11.4793527,7.3142334 Z" id="形状"></path>
+                    </g>
+                    <use id="椭圆形" stroke="#D2FCFF" mask="url(#mask-5)" stroke-width="2" stroke-dasharray="2,2" xlink:href="#path-4"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

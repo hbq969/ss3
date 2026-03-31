@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="560px" height="53px" viewBox="0 0 560 53" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>短标题bg</title>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#02BCFF" stop-opacity="0.3" offset="0%"></stop>
+            <stop stop-color="#02BCFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#02BCFF" offset="0%"></stop>
+            <stop stop-color="#02BCFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-中国地图" transform="translate(-40, -149)">
+            <g id="标题1" transform="translate(40, 143)">
+                <g id="短标题bg" transform="translate(0, 6)">
+                    <polygon id="矩形" fill="url(#linearGradient-1)" points="4.86956522 21 560 21 555.130435 51 0 51"></polygon>
+                    <rect id="矩形" fill="url(#linearGradient-2)" x="0" y="51" width="555.130435" height="1.5"></rect>
+                    <g id="编组" transform="translate(21, 0)" fill="#16F1FF" fill-rule="nonzero">
+                        <polygon id="路径" points="27 21.6969231 7.23404987 42 0.561822865 35.58 14.2173689 21.5538462 0 6.26769232 6.82080826 0"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44px" height="44px" viewBox="0 0 44 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-资产</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#1BC4FF" offset="0%"></stop>
+            <stop stop-color="#30F2FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="21.3853645%" x2="50%" y2="81.4415171%" id="linearGradient-2">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#B3EBFF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M113.5,292 L116.25,292 L116.25,297.5 C116.25,299.018783 117.481217,300.25 119,300.25 L141,300.25 C142.518783,300.25 143.75,299.018783 143.75,297.5 L143.75,292 L146.5,292 C149.537566,292 152,294.462434 152,297.5 L152,330.5 C152,333.537566 149.537566,336 146.5,336 L113.5,336 C110.462434,336 108,333.537566 108,330.5 L108,297.5 C108,294.462434 110.462434,292 113.5,292 Z M141.0495,307.28725 L127.98975,320.347 L120.43275,311.5305 L117.3005,314.2145 L127.756,326.4135 L143.9645,310.205 L141.0495,307.28725 Z M141,292 L141,294.75 C141,296.268783 139.768783,297.5 138.25,297.5 L121.75,297.5 C120.231217,297.5 119,296.268783 119,294.75 L119,292 L141,292 Z" id="path-3"></path>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-中国地图" transform="translate(-108, -292)" fill-rule="nonzero">
+            <g id="icon-资产">
+                <use fill="url(#linearGradient-1)" xlink:href="#path-3"></use>
+                <use fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+            </g>
+        </g>
+    </g>
+</svg>

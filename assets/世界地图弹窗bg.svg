@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="206px" height="120px" viewBox="0 0 206 120" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>世界地图弹窗bg</title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="198" height="112" rx="2"></rect>
+        <filter x="-3.5%" y="-4.5%" width="107.1%" height="112.5%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#3AE3FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" stop-opacity="0.293597028" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#D9F5FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-5">
+            <stop stop-color="#16F1FF" offset="0%"></stop>
+            <stop stop-color="#1BC4FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-世界地图悬停" transform="translate(-793, -551)">
+            <g id="编组-10" transform="translate(675, 499)">
+                <g id="世界地图弹窗bg" transform="translate(122, 54)">
+                    <g id="矩形" opacity="0.397553943">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use fill="#000000" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    </g>
+                    <rect id="矩形" stroke="url(#linearGradient-4)" fill="url(#linearGradient-3)" x="8" y="8" width="182" height="96" rx="2"></rect>
+                    <path d="M10,8 L188,8 C189.104569,8 190,8.8954305 190,10 L190,38 L190,38 L8,38 L8,10 C8,8.8954305 8.8954305,8 10,8 Z" id="矩形" fill="url(#linearGradient-5)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

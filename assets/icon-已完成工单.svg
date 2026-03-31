@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="55px" height="55px" viewBox="0 0 55 55" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-已完成工单</title>
+    <defs>
+        <linearGradient x1="52.9151077%" y1="-0.310591202%" x2="52.9151077%" y2="100.560521%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#03B7FF" stop-opacity="0.200793269" offset="52.696132%"></stop>
+            <stop stop-color="#03B7FF" stop-opacity="0.44" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="10" y="10" width="44" height="44" rx="4"></rect>
+        <filter x="-4.5%" y="-4.5%" width="109.1%" height="109.1%" filterUnits="objectBoundingBox" id="filter-3">
+            <feGaussianBlur stdDeviation="1.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="-1" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.0862745098   0 0 0 0 0.945098039   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="52.9151077%" y1="-0.310591202%" x2="52.9151077%" y2="100.560521%" id="linearGradient-4">
+            <stop stop-color="#D2FCFF" offset="0%"></stop>
+            <stop stop-color="#16F1FF" stop-opacity="0.498197115" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="53.3096887%" y1="100%" x2="53.3096887%" y2="-3.82179783%" id="linearGradient-5">
+            <stop stop-color="#D2FCFF" stop-opacity="0.676655376" offset="0%"></stop>
+            <stop stop-color="#5FFFFF" offset="100%"></stop>
+            <stop stop-color="#16F1FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#16F1FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#16F1FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#D2FCFF" offset="0%"></stop>
+            <stop stop-color="#16F1FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="03.20" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="移动云安全态势大屏-中国地图" transform="translate(-2028, -259)" fill-rule="nonzero">
+            <g id="icon-已完成工单" transform="translate(2029, 260)">
+                <g id="矩形">
+                    <use fill-opacity="0.6" fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                    <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                </g>
+                <g id="icon-工单" transform="translate(21, 21)" fill="url(#linearGradient-4)" stroke="url(#linearGradient-5)" stroke-width="0.2">
+                    <path d="M5.4,1.2 L5.4,5.094 L16.6,5.094 L16.6,1.2 L20.9,1.2 C21.1761424,1.2 21.4261424,1.31192881 21.6071068,1.49289322 C21.7880712,1.67385763 21.9,1.92385763 21.9,2.2 L21.9,20.9 C21.9,21.1761424 21.7880712,21.4261424 21.6071068,21.6071068 C21.4261424,21.7880712 21.1761424,21.9 20.9,21.9 L1.1,21.9 C0.823857625,21.9 0.573857625,21.7880712 0.392893219,21.6071068 C0.211928813,21.4261424 0.1,21.1761424 0.1,20.9 L0.1,2.2 C0.1,1.92385763 0.211928813,1.67385763 0.392893219,1.49289322 C0.573857625,1.31192881 0.823857625,1.2 1.1,1.2 L5.4,1.2 Z M16.71,15.3 L5.51,15.3 L5.51,17.7 L16.71,17.7 L16.71,15.3 Z M16.71,9.8 L5.51,9.8 L5.51,12.299 L16.71,12.299 L16.71,9.8 Z M15.278,0.1 L15.278,3.618 L6.678,3.618 L6.678,0.1 L15.278,0.1 Z" id="形状"></path>
+                </g>
+                <g id="编组">
+                    <path d="M10,20 C4.4771525,20 0,15.5228475 0,10 C0,4.4771525 4.4771525,0 10,0 C15.5228475,0 20,4.4771525 20,10 C20,15.5228475 15.5228475,20 10,20 Z" id="路径" stroke="url(#linearGradient-7)" stroke-width="0.5" fill="url(#linearGradient-6)"></path>
+                    <path d="M7.68725201,13.6981024 C7.88938189,13.8910866 8.16727527,14 8.45754622,14 C8.74781717,14 9.02571056,13.8910866 9.22784044,13.6981024 L15.6880413,7.689936 C15.9577369,7.43925477 16.0625756,7.07433226 15.9630657,6.73263126 C15.8635559,6.39093025 15.5748153,6.12436326 15.2056098,6.03334348 C14.8364043,5.9423237 14.4428249,6.04067921 14.1731293,6.29136044 L8.40105798,11.5526685 L5.83341059,9.17413863 C5.40798884,8.78793267 4.72514137,8.7943221 4.30822807,9.18840983 C3.89131476,9.58249755 3.8982122,10.2150506 4.32363393,10.6012565 L7.68725201,13.6981024 Z" id="路径" fill="#FFFFFF"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
